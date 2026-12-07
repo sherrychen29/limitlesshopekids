@@ -446,6 +446,16 @@ window.addEventListener('load', updateActiveNav);
 (function initEventsList() {
     const SITE_EVENTS = [
         {
+            date: '2026-12-07',
+            label: 'December 7 2026',
+            text: 'Dropped off <b>160 handmade donations</b> (80 cards and 80 crafts) for <b>University of Toronto\'s Autism Educational Support Club</b> to be distributed to kids in their winter tutoring programs.'
+        },
+        {
+            date: '2026-12-02',
+            label: 'December 2 2026',
+            text: 'Dropped off <b>110 handmade donations</b> (55 cards and 55 crafts) for <b>Meet Me At The Crossroads</b> to be distributed to kids in their winter programs.'
+        },
+        {
             date: '2026-11-03',
             label: 'November 3 2026',
             text: 'Received recognition from the <b>Premier of Ontario, Doug Ford</b>, for our work in supporting kids with disabilities across Ontario.'
